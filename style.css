@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    place-items: center;
+    background: #f4f6f8;
+    color: #202a35;
+    font-family: Arial, sans-serif;
+}
+
+.avance {
+    width: min(100%, 420px);
+    padding: 32px;
+    border: 1px solid #e1e6eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.etiqueta {
+    margin: 0 0 12px;
+    color: #477a5b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.descripcion {
+    margin: 12px 0 0;
+    color: #687581;
+    line-height: 1.5;
+}
